@@ -64,6 +64,8 @@ uv run pytest
 
 Shareable project pitch: [`docs/index.html`](docs/index.html) (source: [`docs/projekt_pitch.md`](docs/projekt_pitch.md))
 
+Decision log (deviations from the pitch, filters, removed features): [`docs/entscheidungslog.md`](docs/entscheidungslog.md)
+
 ---
 
 ## License
